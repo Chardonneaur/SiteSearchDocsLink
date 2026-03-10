@@ -1,0 +1,6 @@
+{
+    "SiteSearchDocsLink": {
+        "Description": "If your internal search keywords are not passed in the page URL, Matomo supports alternative tracking methods.",
+        "LinkLabel": "See the site search documentation"
+    }
+}
